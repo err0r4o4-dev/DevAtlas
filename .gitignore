@@ -1,0 +1,56 @@
+# Environment and credentials
+.env
+.env.*
+!.env.example
+.direnv/
+secrets/
+credentials.json
+service-account.json
+*.private.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+
+# Workspace-local state and temporary files
+.local/
+.tmp/
+tmp/
+*.tmp
+*.swp
+*.swo
+*~
+*.log
+
+# Build, dependencies, and test output for stack candidates
+node_modules/
+.next/
+.astro/
+dist/
+out/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+coverage/
+.coverage
+.cache/
+playwright-report/
+test-results/
+
+# Editor and agent local settings
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/settings.json
+!.vscode/tasks.json
+.claude/settings.local.json
+*.code-workspace.local
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
